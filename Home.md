@@ -5,3 +5,9 @@ Welcome to the Snake wiki!
 | ------------- | ------------- |---------------|
 | Content Cell  | Content Cell  |text |
 | Content Cell  | Content Cell  |textsdf|
+| Content Cell  | Content Cell  |text |
+| Content Cell  | Content Cell  |textsdf|
+| Content Cell  | Content Cell  |text |
+| Content Cell  | Content Cell  |textsdf|
+| Content Cell  | Content Cell  |text |
+| Content Cell  | Content Cell  |textsdf|
