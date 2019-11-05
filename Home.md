@@ -1,7 +1,7 @@
 Welcome to the Snake wiki!
 
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| First Header  | Second Header |    column    |
+| ------------- | ------------- |---------------|
+| Content Cell  | Content Cell  |text |
+| Content Cell  | Content Cell  |textsdf|
